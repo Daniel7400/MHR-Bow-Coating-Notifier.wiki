@@ -1,4 +1,4 @@
-## 1. How do I install the mod?
+### 1. How do I install the mod?
 This mod has 2 hard dependencies, both of which must already be installed for this mod to work.
 * [REFramework](https://www.nexusmods.com/monsterhunterrise/mods/26)
 * [REFramework Direct2D](https://www.nexusmods.com/monsterhunterrise/mods/134)
@@ -10,5 +10,31 @@ This mod has 2 hard dependencies, both of which must already be installed for th
 
 ***
 
-## 2. Where do I put the mod files?
+### 2. Where do I put the mod files?
 If you used the [Fluffy Mod Manager](https://www.nexusmods.com/monsterhunterrise/mods/7), you can skip this, unless you just want to know exactly where the files are.
+
+**[your Steam games path]/MonsterHunterRise/reframework/autorun**
+
+***
+
+### 3. Where is the config file located?
+You can find the config file here: **[your Steam games path]/MonsterHunterRise/reframework/data/Bow_Coating_Notifier**
+
+***
+
+### 4. Where are the language files located?
+You can find the language files here: **[your Steam games path]/MonsterHunterRise/reframework/data/Bow_Coating_Notifier/languages**
+
+***
+
+### 5. Where are the font files located?
+You can find the font files here: **[your Steam games path]/MonsterHunterRise/reframework/fonts**
+
+***
+
+### 6. Can I change the way the mod looks or behaves?
+Yes! There are a bunch of options in the REFramework UI mod menu that can change the look of the mod as well as how it behaves. See more in the Configuration section.
+
+***
+
+### 7. Can I change 
