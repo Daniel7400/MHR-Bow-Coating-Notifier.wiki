@@ -27,11 +27,11 @@ Because of the way the language files are stored, and their format, they can be 
 - **notification**: The section that contains all of the text that will be displayed with the notifications themselves. Changing any of these will result in changes to the text that is displayed in the notifications.
 3. Make the changes you want to make to the file and save.
 4. Find a JSON validator online and copy the contents of your modified file and paste them into the validator. You need to verify the modifications still result in a valid JSON structure, otherwise the mod won't be able to read them.
-5. If you are **NOT** already in-game skip to step 6. Otherwise if you are already in-game when you made these changes, open the REFramework UI (default is pressing "Insert") and expand the **ScriptRunner** section and press the **Reset scripts** button, now skip to step 7.
+5. If you are already in-game then skip to step 7. Otherwise, all you need to do is launch the game and wait for the REFramework to initialize.
+6. Open the REFramework UI (default is pressing "Insert") and expand the **ScriptRunner** section and press the **Reset scripts** button.
 
 ![](https://github.com/Daniel7400/MHR-Bow-Coating-Notifier/assets/8680338/37ecb84b-a604-4d24-aa72-0a8c5998c9cf)
 
-6. If you did **NOT** already have the game running, all you need to do is launch the game and wait for the REFramework to initialize.
 7. TBD
 
 ***
