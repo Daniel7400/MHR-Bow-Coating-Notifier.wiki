@@ -52,6 +52,6 @@ A section dedicated to modifying various aspects about the warning notifications
 ***
 
 ### Language Settings
-A section that contains a dropdown list with, set as en-US by default, that allows you to change the language used in the REFramework mod UI and the notification. If you would like more information, go check out the [Language](Language) page.
+A section that contains a dropdown list, with the built in en-US selected as default, that allows you to change the language used in the REFramework mod UI and the notification. If you would like more information, go check out the [Language](Language) page.
 
 ![image](https://github.com/Daniel7400/MHR-Bow-Coating-Notifier/assets/8680338/ac54dab3-b517-4edf-bef1-532e783efead)
