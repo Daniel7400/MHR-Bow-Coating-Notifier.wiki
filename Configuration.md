@@ -6,9 +6,6 @@ This mod offers a wide array of options for customization so you can tailor the 
 
 ### Overview
 
-
-![image](https://github.com/Daniel7400/MHR-Bow-Coating-Notifier/assets/8680338/968a8b9d-a39d-47c5-8e6e-d96ca7a0d9a3)
-
 <table>
   <tr>
     <td width="40%">
@@ -25,14 +22,13 @@ This mod offers a wide array of options for customization so you can tailor the 
 ### Notification Display Settings
 A section dedicated to modifying various aspects about the notification.
 
-
 <table>
   <tr>
     <td width="40%">
         <img src="https://github.com/Daniel7400/MHR-Bow-Coating-Notifier/assets/8680338/de69471a-beac-4852-b472-3f1927549e2f" width="100%">
     </td>
     <td width="60%">
-        &bull; <strong>Only visible while aiming</strong> - A checkbox, checked by default, that is used to force the mod to only show the notification while you are aiming the bow. When un-checked, the notification will display as long as you have your bow pulled out.<br><br>&bull; <strong>Adjust Position</strong> - A couple of number sliders, set to 0 by default, that can be used to move where the notification is drawn on the screen. Changes to the X position move it left and right. Changes to the Y position move it up and down.<br><br>&bull; <strong>Font Size</strong> - A number slider, set to 35 by default, that can be used to adjust the size of the text within the notification.<br><br>&bull; <strong>Message Text Color</strong> - A color picker, set as white by default, that can be used to adjust the color of the text that is contained within the notification.<br><br>&bull; <strong>Box Outline Color</strong> - A color picker, set as red by default, that can be used to adjust the color of the outline of the notification.<br><br>&bull; <strong>Box Background Color</strong> - A color picker with alpha (transparency), set as black, that can be used to adjust the color and transparency for the background of the notification.
+        &bull; <strong>Only visible while aiming</strong> - A checkbox, checked by default, that is used to force the mod to only show the notification while you are aiming the bow. When un-checked, the notification will display as long as you have your bow pulled out.<br><br>&bull; <strong>Adjust Position</strong> - A couple of number sliders, set to 0 by default, that can be used to move where the notification is drawn on the screen. Changes to the X position move it left and right. Changes to the Y position move it up and down.<br><br>&bull; <strong>Font Size</strong> - A number slider, set to 35 by default, that can be used to adjust the size of the text within the notification.<br><br>&bull; <strong>Message Text Color</strong> - A color picker, set as white by default, that can be used to adjust the color of the text that is contained within the notification. The current look of the color can be seen in the preview box labeled as <strong>Current</strong> to the right of the picker.<br><br>&bull; <strong>Box Outline Color</strong> - A color picker, set as red by default, that can be used to adjust the color of the outline of the notification. The current look of the color can be seen in the preview box labeled as <strong>Current</strong> to the right of the picker.<br><br>&bull; <strong>Box Background Color</strong> - A color picker with alpha (transparency), set as black, that can be used to adjust the color and transparency for the background of the notification. The current look of the color can be seen in the preview box labeled as <strong>Current</strong> to the right of the picker.
     </td>
   </tr>
 </table>
@@ -42,11 +38,20 @@ A section dedicated to modifying various aspects about the notification.
 ### Warnings Settings
 A section dedicated to modifying various aspects about the warning notifications specifically.
 
-| Image | Details  |
-| -------- | ----------- |
-| <img src="https://github.com/Daniel7400/MHR-Bow-Coating-Notifier/assets/8680338/0dd1a65e-5211-46ce-9f7f-aa28a61d026e" width="1000px"> | &bull; **Enable Warnings** - A checkbox, checked by default, that controls whether warnings will be displayed or not. When un-checked, warnings will not be displayed at all.<br><br>&bull; **Display when** - A dropdown list, set as "Shots Remaining" by default, that allows you to control which method is used to determine when the warnings should be displayed. The first option is "Shots Remaining" which checks against the actual amount of shots you have left before the coating is used up. The second option is "Percentage of Shots Remaining" which uses the amount of shots you have left and the maximum that can be held in your pouch to calculate the percentage.<br><br>&bull; **Is Equal to OR Less than** - A number slider, set as 3 by default, which is the number to be checked against when using the display when option above. If the option selected is "Shots Remaining" then this number will be what your number of remaining shots is compared against. If the option selected is "Percentage of Shots Remaining" then this number will be the percentage to compare your percentage of remaining shots against.<br><br>&bull; **Message Text Color** - A color picker, set as white by default, that can be used to adjust the color of the text that is contained within the warning notification specifically.<br><br>&bull; **Box Outline Color** - A color picker, set as a yellowish gold by default, that can be used to adjust the color of the outline of the warning notification specifically.<br><br>&bull; **Box Background Color** - A color picker with alpha (transparency), set as black, that can be used to adjust the color and transparency for the background of the warning notification specifically. |
+<table>
+  <tr>
+    <td width="40%">
+        <img src="https://github.com/Daniel7400/MHR-Bow-Coating-Notifier/assets/8680338/0dd1a65e-5211-46ce-9f7f-aa28a61d026e" width="100%">
+    </td>
+    <td width="60%">
+        &bull; <strong>Enable Warnings</strong> - A checkbox, checked by default, that controls whether warnings will be displayed or not. When un-checked, warnings will not be displayed at all.<br><br>&bull; <strong>Display when</strong> - A dropdown list, set as "Shots Remaining" by default, that allows you to control which method is used to determine when the warnings should be displayed. The first option is "Shots Remaining" which checks against the actual amount of shots you have left before the coating is used up. The second option is "Percentage of Shots Remaining" which uses the amount of shots you have left and the maximum that can be held in your pouch to calculate the percentage.<br><br>&bull; <strong>Is Equal to OR Less than</strong> - A number slider, set as 3 by default, which is the number to be checked against when using the display when option above. If the option selected is "Shots Remaining" then this number will be what your number of remaining shots is compared against. If the option selected is "Percentage of Shots Remaining" then this number will be the percentage to compare your percentage of remaining shots against.<br><br>&bull; <strong>Message Text Color</strong> - A color picker, set as white by default, that can be used to adjust the color of the text that is contained within the warning notification specifically. The current look of the color can be seen in the preview box labeled as <strong>Current</strong> to the right of the picker.<br><br>&bull; <strong>Box Outline Color</strong> - A color picker, set as a yellowish gold by default, that can be used to adjust the color of the outline of the warning notification specifically. The current look of the color can be seen in the preview box labeled as <strong>Current</strong> to the right of the picker.<br><br>&bull; <strong>Box Background Color</strong> - A color picker with alpha (transparency), set as black, that can be used to adjust the color and transparency for the background of the warning notification specifically. The current look of the color can be seen in the preview box labeled as <strong>Current</strong> to the right of the picker.
+    </td>
+  </tr>
+</table>
 
 ***
 
 ### Language Settings
+A section that contains a dropdown list with, set as en-US by default, that allows you to change the language used in the REFramework mod UI and the notification. If you would like more information, go check out the [Languages](Language) page.
+
 ![image](https://github.com/Daniel7400/MHR-Bow-Coating-Notifier/assets/8680338/ac54dab3-b517-4edf-bef1-532e783efead)
