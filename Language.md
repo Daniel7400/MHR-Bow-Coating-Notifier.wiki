@@ -1,1 +1,1 @@
-TBD
+As mentioned in the [FAQ](FAQ), this mod loads the text it displays directly from language resource files (see [Question #4](FAQ#4-where-are-the-language-files-located) in the FAQ for their location.
