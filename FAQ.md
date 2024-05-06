@@ -33,7 +33,7 @@ You can find the font files here: **[your Steam games path]/MonsterHunterRise/re
 ***
 
 ### 6. Can I change the way the mod looks or behaves?
-Yes! There are a bunch of options in the REFramework UI mod menu that can change the look of the mod as well as how it behaves. See more in the [Configuration](/wiki/Configuration) section.
+Yes! There are a bunch of options in the REFramework UI mod menu that can change the look of the mod as well as how it behaves. See more in the [Configuration](wiki/Configuration) section.
 
 ***
 
