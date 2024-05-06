@@ -11,10 +11,10 @@ This mod offers a wide array of options for customization so you can tailor the 
 
 <table>
   <tr>
-    <td width="25%">
+    <td width="40%">
         <img src="https://github.com/Daniel7400/MHR-Bow-Coating-Notifier/assets/8680338/968a8b9d-a39d-47c5-8e6e-d96ca7a0d9a3" width="100%">
     </td>
-    <td width="75%">
+    <td width="60%">
         &bull; <strong>Reset Config</strong> - A button at the very top of the mod menu, that can be pressed to reset all configuration values back to their default state. This cannot be un-done once pressed, and you will have to re-adjust any settings you want back.<br><br>&bull; <strong>Enabled</strong> - A checkbox, checked by default, that allows you toggle the functionality of the mod on and off. When un-checked the mod won't display any notifications.<br><br>&bull; <strong>Settings</strong> - A broad section to contains the rest of the settings for particular aspects of the mod. Broken into three sections: <a href="#notification-display-settings">Notification Display</a>, <a href="#warnings-settings">Warnings</a>, <a href="#language-settings">Language</a>
     </td>
   </tr>
@@ -28,10 +28,10 @@ A section dedicated to modifying various aspects about the notification.
 
 <table>
   <tr>
-    <td width="25%">
+    <td width="40%">
         <img src="https://github.com/Daniel7400/MHR-Bow-Coating-Notifier/assets/8680338/de69471a-beac-4852-b472-3f1927549e2f" width="100%">
     </td>
-    <td width="75%">
+    <td width="60%">
         &bull; <strong>Only visible while aiming</strong> - A checkbox, checked by default, that is used to force the mod to only show the notification while you are aiming the bow. When un-checked, the notification will display as long as you have your bow pulled out.<br><br>&bull; <strong>Adjust Position</strong> - A couple of number sliders, set to 0 by default, that can be used to move where the notification is drawn on the screen. Changes to the X position move it left and right. Changes to the Y position move it up and down.<br><br>&bull; <strong>Font Size</strong> - A number slider, set to 35 by default, that can be used to adjust the size of the text within the notification.<br><br>&bull; <strong>Message Text Color</strong> - A color picker, set as white by default, that can be used to adjust the color of the text that is contained within the notification.<br><br>&bull; <strong>Box Outline Color</strong> - A color picker, set as red by default, that can be used to adjust the color of the outline of the notification.<br><br>&bull; <strong>Box Background Color</strong> - A color picker with alpha (transparency), set as black, that can be used to adjust the color and transparency for the background of the notification.
     </td>
   </tr>
