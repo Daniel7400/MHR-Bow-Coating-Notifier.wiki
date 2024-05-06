@@ -2,5 +2,22 @@ This mod offers a wide array of options for customization so you can tailor the 
 
 ![](https://github.com/Daniel7400/MHR-Bow-Coating-Notifier/assets/8680338/80f1642f-2428-412f-bd0b-aedb1b063b00)
 
+***
 
-TBD
+### Overview
+
+| Image | Tag example |
+| -------- | ----------- |
+| <img src="https://github.com/Daniel7400/MHR-Bow-Coating-Notifier/assets/8680338/968a8b9d-a39d-47c5-8e6e-d96ca7a0d9a3" width="382px"> | &bull; Reset Config - A button at the very top of the mod menu, that can be pressed to reset all configuration values back to their default state. This cannot be un-done once pressed, and you will have to re-adjust any settings you want back.<br><br>&bull; Enabled - A checkbox, checked by default, that allows you toggle the functionality of the mod on and off. When un-checked the mod won't display any notifications.<br><br>&bull; Settings - A broad section to contains the rest of the settings for particular aspects of the mod. Broken into three sections: [Notification Display](Notification Display Settings), Warnings, Language |
+
+***
+
+### Notification Display Settings
+
+***
+
+### Warnings Settings
+
+***
+
+### Language Settings
