@@ -13,22 +13,22 @@ This mod has 2 hard dependencies, both of which must already be installed for th
 ### 2. Where do I put the mod files?
 If you used the [Fluffy Mod Manager](https://www.nexusmods.com/monsterhunterrise/mods/7), you can skip this, unless you just want to know exactly where the files are.
 
-**[your Steam games path]/MonsterHunterRise/reframework/autorun**
+**.../MonsterHunterRise/reframework/autorun**
 
 ***
 
 ### 3. Where is the config file located?
-You can find the config file here: **[your Steam games path]/MonsterHunterRise/reframework/data/Bow_Coating_Notifier**
+You can find the config file here: **.../MonsterHunterRise/reframework/data/Bow_Coating_Notifier**
 
 ***
 
 ### 4. Where are the language files located?
-You can find the language files here: **[your Steam games path]/MonsterHunterRise/reframework/data/Bow_Coating_Notifier/languages**
+You can find the language files here: **.../MonsterHunterRise/reframework/data/Bow_Coating_Notifier/languages**
 
 ***
 
 ### 5. Where are the font files located?
-You can find the font files here: **[your Steam games path]/MonsterHunterRise/reframework/fonts**
+You can find the font files here: **.../MonsterHunterRise/reframework/fonts**
 
 ***
 
