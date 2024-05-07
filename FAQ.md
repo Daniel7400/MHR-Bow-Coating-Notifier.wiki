@@ -33,9 +33,9 @@ You can find the font files here: **.../MonsterHunterRise/reframework/fonts**
 ***
 
 ### 6. Can I change the way the mod looks or behaves?
-Yes! There are a bunch of options in the REFramework UI mod menu that can change the look of the mod as well as how it behaves. See more in the [Configuration](Configuration) section.
+Yes! There are a bunch of options in the REFramework UI mod menu that can change the look of the mod as well as how it behaves. See more on the [Configuration](Configuration) wiki page.
 
 ***
 
 ### 7. Can I change the text or translations?
-Yes! This mod uses language resource files to load and display all the text in the menus and notifications. All languages other than English have been machine translated with Google Translate so it's very likely they not the best translations. See more in the [Language](Language) section.
+Yes! This mod uses language resource files to load and display all the text in the menus and notifications. All languages other than English have been machine translated with Google Translate so it's very likely they not the best translations. See more on the [Language](Language) wiki page.
