@@ -17,7 +17,7 @@ There should be no file conflicts besides maybe some font files, which you can i
 
 ***
 
-### 3. What files are included with the mod?
+### 3. What files are included with the mod? / Where are the files for this mod?
 You can see the full tree of files that are included with the mod below.
 
 ```
