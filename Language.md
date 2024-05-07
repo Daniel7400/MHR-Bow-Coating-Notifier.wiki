@@ -53,7 +53,7 @@ TBD
 *** 
 
 ### Resources
-TBD
+Modifying or adding languages can be a bit daunting at first glance but hopefully these resources help you with any questions that you might have regarding the more complicated parts of the process.
 
 ### Unicode Glyph Ranges
 You can go here to see all of the Unicode glyph ranges available: [https://symbl.cc/en/unicode-table](https://symbl.cc/en/unicode-table)
@@ -70,5 +70,9 @@ Since different languages require different characters to show and font files ca
 
 ![image](https://github.com/Daniel7400/MHR-Bow-Coating-Notifier/assets/8680338/6c4ca597-be11-4073-abe6-f1ad3562fa73)
 
+5. Now you should be able to reference the font in your language file!
 
--- Country/Language Codes: https://simplelocalize.io/data/locales
+### Country/Language Codes:
+This is more a preference thing, but it also helps keep the languages organized and lets you easily pick between them. To find a list of these country/language codes you can go here: [https://simplelocalize.io/data/locales](https://simplelocalize.io/data/locales)
+
+Then when you are on the page, you can use the included search by to search by language name or country name and find the one you are looking for.
