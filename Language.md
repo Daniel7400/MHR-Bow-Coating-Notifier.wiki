@@ -21,8 +21,8 @@ Because of the way the language files are stored, and their format, they can be 
 
 1. To modify an existing language file, first open that file in some form of text editor (such as Notepad++ or VS Code).
 2. Inside the file you will find a couple of important sections and values:
- - **font**: The font type to use for this language. Since different languages require different symbols/glyphs to display, you may need to use a specific font that has support for those to get it to show properly in game. (See the resources below for more info about fonts)
- - **unicode_glyph_ranges**: A collection of hex strings that represent ranges of Unicode glyphs to allow when displaying text. Even with a proper font loaded, you may need to look up specific Unicode glyph ranges for the font to display those characters properly. (See the resources below for more info about Unicode glyph ranges.
+ - **font**: The font type to use for this language. Since different languages require different symbols/glyphs to display, you may need to use a specific font that has support for those to get it to show properly in game. (see more information in the [Fonts resources section](#fonts) below)
+ - **unicode_glyph_ranges**: A collection of hex strings that represent ranges of Unicode glyphs to allow when displaying text. Even with a proper font loaded, you may need to look up specific Unicode glyph ranges for the font to display those characters properly. (see more information in the [Unicode glyph ranges resources section](#unicode-glyph-ranges) below)
  - **ui**: The section that contains all of the text that will be displayed in the REFramework UI mod menu. Changing any of these will result in changes to the text that is displayed in the REFramework UI mod menu.
  - **notification**: The section that contains all of the text that will be displayed with the notifications themselves. Changing any of these will result in changes to the text that is displayed in the notifications.
 3. Make the changes you want to make to the file and save. Be careful not to change the actual structure of the file or the ordering, you should just be updated the text itself.
@@ -48,8 +48,9 @@ Because of the way the language files are stored, and their format, they can be 
 TBD
 
 1. To create a new language file, I first recommend making a copy of the **en-US.json** file and naming the copy after the country code (see more about country codes in the resources section below) for the language you are trying to add. The file can technically be named anything, but to keep consistency I recommend using the country code style name.
-2. If you are unsure which font to use, I would leave it alone, otherwise set the font value to the name of the new font file and add the new font that are not already included here: /reframework/fonts (see more about fonts in the [resources section](#unicode-glyph-ranges) below)
-3. If you are unsure if your language requires any special Unicode glyph ranges, I would leave it alone for now, otherwise you can add the hex strings that represent the ranges for the Unicode glyphs (see more about Unicode glyphs in the  below).
+2. If you are unsure which font to use, I would leave it alone, otherwise set the font value to the name of the new font file and add the new font that are not already included here: /reframework/fonts (see more information in the [Fonts resources section](#fonts) below)
+3. If you are unsure if your language requires any special Unicode glyph ranges, I would leave it alone for now, otherwise you can add the hex strings that represent the ranges for the Unicode glyphs (see more information in the [Unicode glyph ranges resources section](#unicode-glyph-ranges) below).
+
 *** 
 
 ### Resources
