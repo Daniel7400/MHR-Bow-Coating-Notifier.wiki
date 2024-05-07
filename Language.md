@@ -21,14 +21,15 @@ Because of the way the language files are stored, and their format, they can be 
 
 1. To modify an existing language file, first open that file in some form of text editor (such as Notepad++ or VS Code).
 2. Inside the file you will find a couple of important sections and values:
-- **font**: The font type to use for this language. Since different languages require different symbols/glyphs to display, you may need to use a specific font that has support for those to get it to show properly in game. (See the resources below for more info about fonts)
-- **unicode_glyph_ranges**: A collection of hex strings that represent ranges of Unicode glyphs to allow when displaying text. Even with a proper font loaded, you may need to look up specific Unicode glyph ranges for the font to display those characters properly. (See the resources below for more info about Unicode glyph ranges.
-- **ui**: The section that contains all of the text that will be displayed in the REFramework UI mod menu. Changing any of these will result in changes to the text that is displayed in the REFramework UI mod menu.
-- **notification**: The section that contains all of the text that will be displayed with the notifications themselves. Changing any of these will result in changes to the text that is displayed in the notifications.
+ - **font**: The font type to use for this language. Since different languages require different symbols/glyphs to display, you may need to use a specific font that has support for those to get it to show properly in game. (See the resources below for more info about fonts)
+ - **unicode_glyph_ranges**: A collection of hex strings that represent ranges of Unicode glyphs to allow when displaying text. Even with a proper font loaded, you may need to look up specific Unicode glyph ranges for the font to display those characters properly. (See the resources below for more info about Unicode glyph ranges.
+ - **ui**: The section that contains all of the text that will be displayed in the REFramework UI mod menu. Changing any of these will result in changes to the text that is displayed in the REFramework UI mod menu.
+ - **notification**: The section that contains all of the text that will be displayed with the notifications themselves. Changing any of these will result in changes to the text that is displayed in the notifications.
 3. Make the changes you want to make to the file and save.
 4. Find a JSON validator online and copy the contents of your modified file and paste them into the validator. You need to verify the modifications still result in a valid JSON structure, otherwise the mod won't be able to read them.
-5. If you are already in-game then skip to step 7. Otherwise, all you need to do is launch the game and wait for the REFramework to initialize.
-6. Open the REFramework UI (default is pressing "Insert") and expand the **ScriptRunner** section and press the **Reset scripts** button.
+
+5. If you do **NOT** have the game running then just launch the game and wait for REFramework to initialize, then skip to step 7.
+6. Otherwise, if you **DO** have the game running already then open the REFramework UI (default is pressing "Insert") and expand the **ScriptRunner** section and press the **Reset scripts** button.
 
 ![](https://github.com/Daniel7400/MHR-Bow-Coating-Notifier/assets/8680338/37ecb84b-a604-4d24-aa72-0a8c5998c9cf)
 
