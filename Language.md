@@ -44,7 +44,7 @@ Because of the way the language files are stored, and their format, they can be 
 9. An important note, there are two language strings that need a special set of characters inside of them to display properly.
 ![image](https://github.com/Daniel7400/MHR-Bow-Coating-Notifier/assets/8680338/858149f4-4cbc-4531-b3f5-89439c63fbd6)
 
-These will display in the warning notification, and the "**%i**" will be converted to the actual number of shots to display. This is done because certain languages don't always have the number in the front like English, so by making sure to include this no matter the language the number will be shown.
+These will display in the warning notification, and the `%i` will be converted to the actual number of shots to display. This is done because certain languages don't always have the number in the front like English, so by making sure to include this no matter the language the number will be shown.
 - Ex.) Japanese
 
 ![image](https://github.com/Daniel7400/MHR-Bow-Coating-Notifier/assets/8680338/05e53a44-f712-4eea-a79d-533c4f935e8f)
@@ -96,7 +96,7 @@ Since different languages require different characters to show and font files ca
 3. Read the included **README.txt** to find out more info on the included font files. But more than likely you can just go into the **static** folder that was extracted and use the **NotoSans(something)-Bold.tff**. Where the (something) will likely be 2 characters to designate what language the font is for.
 
 - Ex.) If you downloaded the Japanese font, you would want likely want to use the **NotoSansJP-Bold.tff**
-4. Copy/move the selected font file you want to use and place it in the fonts folder: **...MonsterHunterRise/reframework/fonts**
+4. Copy/move the selected font file you want to use and place it in the fonts folder: `...MonsterHunterRise/reframework/fonts`
 
 ![image](https://github.com/Daniel7400/MHR-Bow-Coating-Notifier/assets/8680338/6c4ca597-be11-4073-abe6-f1ad3562fa73)
 
