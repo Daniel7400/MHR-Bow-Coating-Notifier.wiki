@@ -41,6 +41,15 @@ Because of the way the language files are stored, and their format, they can be 
 
 ![image](https://github.com/Daniel7400/MHR-Bow-Coating-Notifier/assets/8680338/684438ef-f47d-43e3-a33e-aa7a4ecbf6d0)
 
+9. An important note, there are two language strings that need a special set of characters inside of them to display properly.
+![image](https://github.com/Daniel7400/MHR-Bow-Coating-Notifier/assets/8680338/858149f4-4cbc-4531-b3f5-89439c63fbd6)
+
+These will display in the warning notification, and the "**%i**" will be converted to the actual number of shots to display. This is done because certain languages don't always have the number in the front like English, so by making sure to include this no matter the language the number will be shown.
+- Ex.) Japanese
+
+![image](https://github.com/Daniel7400/MHR-Bow-Coating-Notifier/assets/8680338/05e53a44-f712-4eea-a79d-533c4f935e8f)
+
+
 
 ***
 
