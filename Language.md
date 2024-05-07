@@ -58,6 +58,25 @@ Modifying or adding languages can be a bit daunting at first glance but hopefull
 ### Unicode Glyph Ranges
 You can go here to see all of the Unicode glyph ranges available: [https://symbl.cc/en/unicode-table](https://symbl.cc/en/unicode-table)
 
+1. From there you can either search using their included search bar if you know the range you are looking for, or if you aren't sure you can try to search online (Google, etc.) something like: **(my language name)** Unicode glyph ranges
+- From there it might require some searching through multiple pages, but someone somewhere should have something relating to it.
+2. Once you find the range, it should look something like this (ex. I want Cyrillic):
+
+![image](https://github.com/Daniel7400/MHR-Bow-Coating-Notifier/assets/8680338/2e1afc2f-9ad2-4ab2-b0e8-5f90b8c1b70f)
+
+3. You might not need all of them that show up, so it might be a bit of trail and error when adding them until everything loads in the mod.
+4. You would take a range ![image](https://github.com/Daniel7400/MHR-Bow-Coating-Notifier/assets/8680338/2b04ce9b-797b-49cf-91c8-2efa47a1db60) (in this case **0400** to **04FF**) and write that as a hex code in the **unicode_glyph_ranges** section.
+5. This is done by taking those two values and adding a **0x** (this is a zero, followed by an x). Which would be done like this:
+
+![image](https://github.com/Daniel7400/MHR-Bow-Coating-Notifier/assets/8680338/be045a4a-035b-405e-9ef7-e25cb65214d8)
+
+6. When adding these values, make sure each starts with the required **0x**, is wrapped in double quotes, and is separated by commas. I recommend to keep the ones of the same range on the same line, but when adding more than a single range to have each range on it's own line.
+
+7. When you are done, make sure to validate the file is still valid by coping the contents of your file and paste them into some JSON validator online.
+
+8. Launch the game and verify your language file shows in the dropdown list, if not, you might have an issue with something in the file. If it does, select your language file and verify that the text should expect to show actually does show as expected. If not, you might be missing a range or might have entered the wrong one. It is also possible that the font you are using doesn't support the characters/glyphs you are trying to display so make sure you are using the correct font for your language.
+
+
 ### Fonts
 Since different languages require different characters to show and font files can only contain so many glyphs inside them, you might need to find a specialized font for your language. A good place to find these fonts is here: [https://fonts.google.com/noto](https://fonts.google.com/noto)
 
