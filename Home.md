@@ -1,4 +1,4 @@
-Welcome to the MHR-Bow-Coating-Notifier wiki!
+Welcome to the MHR-Bow-Coating-Notifier wiki! Here you can find information about the mod and hopefully answer any questions you may have.
 
 ***
 
