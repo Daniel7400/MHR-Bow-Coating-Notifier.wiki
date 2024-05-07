@@ -47,13 +47,28 @@ Because of the way the language files are stored, and their format, they can be 
 ### Adding Language Files
 TBD
 
+1. To create a new language file, I first recommend making a copy of the **en-US.json** file and naming the copy after the country code (see more about country codes in the resources section below) for the language you are trying to add. The file can technically be named anything, but to keep consistency I recommend using the country code style name.
+2. If you are unsure which font to use, I would leave it alone, otherwise set the font value to the name of the new font file and add the new font that are not already included here: /reframework/fonts (see more about fonts in the [resources section](#unicode-glyph-ranges) below)
+3. If you are unsure if your language requires any special Unicode glyph ranges, I would leave it alone for now, otherwise you can add the hex strings that represent the ranges for the Unicode glyphs (see more about Unicode glyphs in the  below).
 *** 
 
 ### Resources
 TBD
 
--- Unicode blocks: https://symbl.cc/en/unicode-table
+### Unicode Glyph Ranges
+You can go here to see all of the Unicode glyph ranges available: [https://symbl.cc/en/unicode-table](https://symbl.cc/en/unicode-table)
 
--- NotoSans: https://fonts.google.com/noto
+### Fonts
+Since different languages require different characters to show and font files can only contain so many glyphs inside them, you might need to find a specialized font for your language. A good place to find these fonts is here: [https://fonts.google.com/noto](https://fonts.google.com/noto)
+
+1. From that page you can enter your language in the search bar or use the filters on the page to find a font that should work. The other fonts being used for this mod are also NotoSans variations.
+2. Download whatever font you want (it should be in a .zip file) and extract it.
+3. Read the included **README.txt** to find out more info on the included font files. But more than likely you can just go into the **static** folder that was extracted and use the **NotoSans(something)-Bold.tff**. Where the (something) will likely be 2 characters to designate what language the font is for.
+
+- Ex.) If you downloaded the Japanese font, you would want likely want to use the **NotoSansJP-Bold.tff**
+4. Copy/move the selected font file you want to use and place it in the fonts folder: **...MonsterHunterRise/reframework/fonts**
+
+![image](https://github.com/Daniel7400/MHR-Bow-Coating-Notifier/assets/8680338/6c4ca597-be11-4073-abe6-f1ad3562fa73)
+
 
 -- Country/Language Codes: https://simplelocalize.io/data/locales
