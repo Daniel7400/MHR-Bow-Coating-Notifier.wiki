@@ -25,7 +25,7 @@ Because of the way the language files are stored, and their format, they can be 
  - **unicode_glyph_ranges**: A collection of hex strings that represent ranges of Unicode glyphs to allow when displaying text. Even with a proper font loaded, you may need to look up specific Unicode glyph ranges for the font to display those characters properly. (See the resources below for more info about Unicode glyph ranges.
  - **ui**: The section that contains all of the text that will be displayed in the REFramework UI mod menu. Changing any of these will result in changes to the text that is displayed in the REFramework UI mod menu.
  - **notification**: The section that contains all of the text that will be displayed with the notifications themselves. Changing any of these will result in changes to the text that is displayed in the notifications.
-3. Make the changes you want to make to the file and save.
+3. Make the changes you want to make to the file and save. Be careful not to change the actual structure of the file or the ordering, you should just be updated the text itself.
 4. Find a JSON validator online and copy the contents of your modified file and paste them into the validator. You need to verify the modifications still result in a valid JSON structure, otherwise the mod won't be able to read them.
 
 5. If you do **NOT** have the game running then just launch the game and wait for REFramework to initialize, then skip to step 7.
@@ -33,7 +33,14 @@ Because of the way the language files are stored, and their format, they can be 
 
 ![](https://github.com/Daniel7400/MHR-Bow-Coating-Notifier/assets/8680338/37ecb84b-a604-4d24-aa72-0a8c5998c9cf)
 
-7. TBD
+7. Expand the **Script Generated UI** section in the REFramework UI, then expand the **Bow Coating Notifier** section, then **Settings**, and finally **Language**. Once the dropdown is shown select the language file you modified.
+
+![image](https://github.com/Daniel7400/MHR-Bow-Coating-Notifier/assets/8680338/b3e0faa6-ee4d-441c-bbba-72c5be4c6e81)
+
+8. The language should change and the text should update accordingly. Verify your new/updated text shows as you expect.
+
+![image](https://github.com/Daniel7400/MHR-Bow-Coating-Notifier/assets/8680338/684438ef-f47d-43e3-a33e-aa7a4ecbf6d0)
+
 
 ***
 
