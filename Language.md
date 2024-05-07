@@ -59,7 +59,7 @@ TBD
 1. To create a new language file, I first recommend making a copy of the **en-US.json** file and naming the copy after the country code (see more about country codes in the resources section below) for the language you are trying to add. The file can technically be named anything, but to keep consistency I recommend using the country code style name.
 2. If you are unsure which font to use, I would leave it alone, otherwise set the font value to the name of the new font file and add the new font that are not already included here: `/reframework/fonts` (see more information in the [Fonts resources section](#fonts) below)
 3. If you are unsure if your language requires any special Unicode glyph ranges, I would leave it alone for now, otherwise you can add the hex strings that represent the ranges for the Unicode glyphs (see more information in the [Unicode glyph ranges resources section](#unicode-glyph-ranges) below).
-4. 
+4. TBD
 
 *** 
 
