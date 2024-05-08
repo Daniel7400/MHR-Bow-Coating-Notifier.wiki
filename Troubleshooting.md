@@ -3,7 +3,7 @@ If for some reason the mod doesn't work for you here are some things you can che
 ***
 
 ### 1. Verify that the mod is installed properly.
-You can refer to [question #3 from the FAQ](FAQ#3-what-files-are-included-with-the-mod) to verify that these files exist in your game directory.
+You can refer to [question #3 from the FAQ](FAQ#3-what-files-are-included-with-the-mod--where-are-the-files-for-this-mod) to verify that these files exist in your game directory.
 
 The game directory is where ever the game was installed, which should be something like this: `.../MonsterHunterRise`
 
@@ -21,7 +21,7 @@ Another option is to go to the config file location: `.../MonsterHunterRise/refr
 ### 3. Update the mod(s).
 Its possible there was a breaking change made to an update in either this mod or one of its requirements which require you to update.
 
-1. Update the [mod](TBD).
+1. Update the [mod](https://www.nexusmods.com/monsterhunterrise/mods/3069).
 2. Update the dependencies for this mod:
 - [REFramework](https://www.nexusmods.com/monsterhunterrise/mods/26)
 - [REFramework Direct2D](https://www.nexusmods.com/monsterhunterrise/mods/134)
@@ -50,7 +50,7 @@ At the worst case scenario you may want to try uninstalling the game, and then r
 ***
 
 ### 8. If NOTHING else works, file a bug report
-If nothing on this list has helped you and you are sure its a problem with the mod itself, you can create a bug report on this repository or leave a post on the [Nexus Mods page](TBD). If you do take this route, **PLEASE** include as much detail as you can. Simply saying it doesn't work without any details does nothing for me in terms of being able to identify a potential problem and attempt to fix it.
+If nothing on this list has helped you and you are sure its a problem with the mod itself, you can create a bug report on this repository or leave a post on the [Nexus Mods page](https://www.nexusmods.com/monsterhunterrise/mods/3069). If you do take this route, **PLEASE** include as much detail as you can. Simply saying it doesn't work without any details does nothing for me in terms of being able to identify a potential problem and attempt to fix it.
 - **Description**: A description of the problem you are having. What steps you did to trigger the issue. When it started. Was it always happening. As much information as possible.
 - **OS Info**: What operating system you are running, and ideally the version and build number. _Windows 11 23H2 22631.3527_
 - **PC Specs**: Your main system components, like CPU, amount of RAM, graphics card.
