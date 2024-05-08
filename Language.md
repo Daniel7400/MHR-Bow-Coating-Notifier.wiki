@@ -1,5 +1,7 @@
 As mentioned in the [FAQ](FAQ#7-can-i-change-the-text-or-translations), this mod loads the text it displays directly from language resource files (see [Question #4](FAQ#4-where-are-the-language-files-located) in the FAQ for their location).
 
+**NOTE: Changing the language to one that uses a new font has the potential to crash the game sometimes. Once the font is actually loaded it should be fine to switch between. I've had it happen on the first switch or it never happening even after multiple switches.**
+
 As also mentioned in the FAQ, all of the included languages besides English were machine translated by Google Translate. You can find the full list of included languages below:
 - en-US (English - US)
 - de-DE (German)
