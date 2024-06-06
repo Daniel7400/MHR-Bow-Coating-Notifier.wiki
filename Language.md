@@ -58,7 +58,7 @@ These will display in the warning notification, and the `%i` will be converted t
 ### Adding Language Files
 This is the process for creating a brand new language file that will be usuable in-game by the mod.
 
-1. To create a new language file, I first recommend making a copy of the **en-US.json** file and naming the copy after the country code (see more about country codes in the resources section below) for the language you are trying to add. The file can technically be named anything, but to keep consistency I recommend using the country code style name.
+1. To create a new language file, I first recommend making a copy of the **en-US.json** file and naming the copy after the country code (see more about country codes in the [resources section](#resources) below) for the language you are trying to add. The file can technically be named anything, but to keep consistency I recommend using the country code style name.
 2. If you are unsure which font to use, I would leave it alone, otherwise set the font value to the name of the new font file and add the new font that are not already included here: `/reframework/fonts` (see more information in the [Fonts resources section](#fonts) below)
 3. If you are unsure if your language requires any special Unicode glyph ranges, I would leave it alone for now, otherwise you can add the hex strings that represent the ranges for the Unicode glyphs (see more information in the [Unicode glyph ranges resources section](#unicode-glyph-ranges) below).
 4. Go through and update the text for each language string to be that of the language you are trying to setup.
@@ -78,7 +78,7 @@ You can go here to see all of the Unicode glyph ranges available: [https://symbl
 
 ![image](https://github.com/Daniel7400/MHR-Bow-Coating-Notifier/assets/8680338/2e1afc2f-9ad2-4ab2-b0e8-5f90b8c1b70f)
 
-3. You might not need all of them that show up, so it might be a bit of trail and error when adding them until everything loads in the mod.
+3. You might not need all of them that show up, so it might be a bit of trial and error when adding them until everything loads in the mod.
 4. You would take a range ![image](https://github.com/Daniel7400/MHR-Bow-Coating-Notifier/assets/8680338/2b04ce9b-797b-49cf-91c8-2efa47a1db60) (in this case **0400** to **04FF**) and write that as a hex code in the **unicode_glyph_ranges** section.
 5. This is done by taking those two values and adding a **0x** (this is a zero, followed by an x). Which would be done like this:
 
