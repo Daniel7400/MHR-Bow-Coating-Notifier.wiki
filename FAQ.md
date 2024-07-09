@@ -25,13 +25,18 @@ You can see the full tree of files that are included with the mod below.
  ┣ 📂autorun
  ┃ ┣📜bow_coating_notifier.lua
  ┃ ┗📂Bow_Coating_Notifier
- ┃   ┣ 📜config_manager.lua
- ┃   ┣ 📜constants.lua
- ┃   ┣ 📜draw_manager.lua
- ┃   ┣ 📜green_comfy_tea_utils.lua
- ┃   ┣ 📜language_manager.lua
- ┃   ┣ 📜sdk_manager.lua
- ┃   ┗ 📜ui_manager.lua
+ ┃   ┣📜config_manager.lua
+ ┃   ┣📜constants.lua
+ ┃   ┣📜draw_manager.lua
+ ┃   ┣📜language_manager.lua
+ ┃   ┣📜sdk_manager.lua
+ ┃   ┣📜ui_manager.lua
+ ┃   ┗📂extensions
+ ┃     ┣📜d2d_extensions.lua
+ ┃     ┣📜imgui_extensions.lua
+ ┃     ┣📜math_extensions.lua
+ ┃     ┣📜sdk_extensions.lua
+ ┃     ┗📜table_extensions.lua
  ┣ 📂data
  ┃ ┗📂Bow_Coating_Notifier
  ┃   ┗📂languages
